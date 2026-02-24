@@ -41,6 +41,7 @@ class MainApp extends StatelessWidget {
 class MainPage extends StatelessWidget {
   const MainPage({
     super.key,
+  
   });
 
   @override
